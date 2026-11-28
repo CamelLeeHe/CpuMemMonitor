@@ -10,7 +10,7 @@
 #include "getMemInfo.h"
 
 /***************************************************
-* @fun   get_items
+* @function   get_items
 * @brief   以空格为切割，取目标字符串
 * @param 
 *		(in) 1. buffer 源字符串  2. item 第几项
@@ -35,7 +35,7 @@ const char* get_items(const char*buffer, unsigned int item){
 }
 
 /***************************************************
-* @fun   get_cpu_total_occupy
+* @function   get_cpu_total_occupy
 * @brief   获取此刻整个CPU的使用时间
 * @param   无
 * @ret   整个CPU使用时间
@@ -68,7 +68,7 @@ Total_Cpu_Occupy_t get_cpu_total_occupy(void){
 }
 
 /***************************************************
-* @fun   get_cpu_proc_occupy
+* @function   get_cpu_proc_occupy
 * @brief   获取此刻指定进程的CPU的使用时间
 * @param   (in) pid;进程pid
 * @ret   该进程的CPU使用时间
@@ -114,7 +114,7 @@ Total_Cpu_Occupy_rate_t cal_cpu_all_rate(Total_Cpu_Occupy_t v1, Total_Cpu_Occupy
 }
 
 /***************************************************
-* @fun   priAllCpuMem
+* @function   priAllCpuMem
 * @brief   获取系统所有进程的CPU占用率及内存使用，并打印
 * @param   (in) delay_us;统计CPU占用率的时间差
 * @ret   成功返回1，失败返回0
