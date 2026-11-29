@@ -16,11 +16,6 @@ void func1_print_tmp2(void){
 
 }
 
-void func2_print(void){
-
-	printf("##func2_win# [%s %s]line: %d  \n",__DATE__,__TIME__,__LINE__);
-
-}
 
 int main(int argc, char *argv[])
 {
