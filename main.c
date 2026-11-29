@@ -10,6 +10,18 @@
 #include "getCpuOccupy.h"
 #include "getMemInfo.h"
 
+void func1_print_tmp2(void){
+	printf("temp 20261126\n");
+	printf("##func1_win# [%s %s]line: %d  \n",__DATE__,__TIME__,__LINE__);
+
+}
+
+void func2_print(void){
+
+	printf("##func2_win# [%s %s]line: %d  \n",__DATE__,__TIME__,__LINE__);
+
+}
+
 int main(int argc, char *argv[])
 {
 	time_t current_time;
@@ -22,6 +34,7 @@ int main(int argc, char *argv[])
 		return 0;
 	}
 	unsigned int delay_us = 1000 * 1000;
+	func2_print();
 	printf("##window 222# [%s %s]line: %d  \n",__DATE__,__TIME__,__LINE__);
 	
     return 0;
