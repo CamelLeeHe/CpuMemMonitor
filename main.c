@@ -16,6 +16,11 @@ void func1_print_tmp2(void){
 
 }
 
+void func3_print(void){
+	printf("temp 20261126\n");
+	printf("##func3_win# [%s %s]line: %d  \n",__DATE__,__TIME__,__LINE__);
+
+}
 
 int main(int argc, char *argv[])
 {
@@ -29,7 +34,7 @@ int main(int argc, char *argv[])
 		return 0;
 	}
 	unsigned int delay_us = 1000 * 1000;
-	func2_print();
+	func3_print();
 	printf("##window 222# [%s %s]line: %d  \n",__DATE__,__TIME__,__LINE__);
 	
     return 0;
